@@ -1,0 +1,31 @@
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;    
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid #2b2839;
+    transition: 0.2s ease-in;
+}
+
+.avatar:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    color: #2b2839;
+    background-color: #EAE6BC;
+    border-bottom: 6px solid #28396C;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+}
